@@ -1,4 +1,4 @@
-Welcome to the Network Engineering Pro wiki!
+Welcome to the Network Pro Strategies wiki!
 
 &NonBreakingSpace;
 
@@ -8,4 +8,4 @@ Welcome to the Network Engineering Pro wiki!
 
 ---
 
-Updated: 5/27/2024
+Updated: 2/25/2025
