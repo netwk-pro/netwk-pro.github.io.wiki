@@ -1,8 +1,15 @@
-# 📌 Overview
+# 🧠 Network Pro — Developer Wiki
 
+> Internal documentation and contributor onboarding resources for the
+> [Network Pro&trade; Web Presence](https://github.com/netwk-pro/netwk-pro.github.io)
+> project.  
 > **Note:** Most of the below links are currently non-functional and serve
 > solely as placeholders. Once pages are added, the placeholder links will be
 > removed.
+
+---
+
+## 📌 Overview
 
 This wiki provides documentation, conventions, and internal tooling references
 to support development, testing, and deployment workflows across the Network Pro
