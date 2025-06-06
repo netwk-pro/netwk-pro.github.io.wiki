@@ -14,65 +14,56 @@ stack.
 
 ### 🛠 Setup & Tooling
 
-- [Environment Requirements](Environment-Requirements.md)  
+- [Environment Requirements](Environment-Requirement)  
   Node, npm, version managers, OS-specific notes.
-- [Editor Configuration](Editor-Configuration.md)  
+- [Editor Configuration](Editor-Configuration)  
   Workspace settings, recommended VS Code/VSCodium extensions.
-- [Recommended VS Code Extensions](Recommended-Extensions.md)  
+- [Recommended VS Code Extensions](Recommended-Extensions)  
   Curated list of extensions to improve DX.
-- [CLI Scripts Reference](CLI-Scripts.md)  
+- [CLI Scripts Reference](CLI-Scripts)  
   `npm run` scripts explained with tips for usage.
 
 ### 🚧 Development
 
-- [Local Development](Local-Development.md)  
+- [Local Development](Local-Development)  
   Running the project, debugging, hot reload, ENV_MODE behavior.
-- [Testing & Audits](Testing-&-Audits.md)  
+- [Testing & Audits](Testing-&-Audits)  
   Vitest, Playwright, Lighthouse, CI reports.
-- [Styling & Components](Styling-&-Components.md)  
+- [Styling & Components](Styling-&-Components)  
   Design system, reusable components, naming conventions.
 
 ### 🔍 Application Behavior
 
-- [Tracking Preferences & Privacy Signals](Tracking-Preferences-&-Privacy-Signals.md)  
+- [Tracking Preferences & Privacy Signals](Tracking-Preferences-&-Privacy-Signals)  
   How
   Network Pro handles consent logic, cookies, DNT/GPC, and reactive
   architecture.
-- [Service Worker Lifecycle](Service-Worker-Lifecycle.md)  
+- [Service Worker Lifecycle](Service-Worker-Lifecycle)  
   Overview of registration, installation, activation, and fetch handling for our
   PWA support.
 
 ### 🚀 CI/CD
 
-- [GitHub Actions Workflows](CI-CD-Workflows.md)  
+- [GitHub Actions Workflows](CI-CD-Workflows)  
   How our deploy/audit pipelines are structured.
-- [Versioning & Releases](Versioning-&-Releases.md)  
+- [Versioning & Releases](Versioning-&-Releases)  
   Publishing, changelog generation, NPM tagging conventions.
 
 ### 🔐 PGP Usage
 
-- [Getting Started with PGP](01-PGP-Howto.md)  
+- [Getting Started with PGP](01-PGP-Howto)  
   Installing GPG, generating keys, and verifying signatures.
-- [PGP on Windows](02-PGP-Windows.md)  
+- [PGP on Windows](02-PGP-Windows)  
   Recommended tools and key management on Windows.
-- [PGP for Email](03-PGP-Email.md)  
+- [PGP for Email](03-PGP-Email)  
   Guidance for using PGP with email clients and services.
 
 ### 📚 Documentation Maintenance
 
-- [Contributing to the Wiki](Contributing-to-the-Wiki.md)  
+- [Contributing to the Wiki](Contributing-to-the-Wiki)  
   Format, tone, and content guidelines for internal docs.
-- [MkDocs Subsite Overview](MkDocs-Subsite.md)  
+- [MkDocs Subsite Overview](MkDocs-Subsite)  
   How the public documentation repo is built and deployed.
-
----
-
-## 📎 Related Repositories
-
-- [Main Site (Web)](https://github.com/netwk-pro/netwk-pro.github.io)
-- [Documentation Site](https://github.com/netwk-pro/docs)
-- [Blog Subsite](https://github.com/netwk-pro/blog)
-- [GitHub Wiki](https://github.com/netwk-pro/netwk-pro.github.io/wiki)
 
 ---
 
