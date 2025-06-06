@@ -1,0 +1,41 @@
+{
+  "name": "@networkpro/wiki",
+  "private": false,
+  "version": "0.0.1",
+  "description": "The GitHub Wiki for Network Pro Strategies.",
+  "keywords": [
+    "github",
+    "networkpro",
+    "wiki"
+  ],
+  "homepage": "https://github.com/netwk-pro/netwk-pro.github.io/wiki",
+  "bugs": {
+    "url": "https://github.com/netwk-pro/netwk-pro.github.io/issues/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/netwk-pro/netwk-pro.github.io.wiki.git"
+  },
+  "license": "CC-BY-4.0 OR GPL-3.0-or-later",
+  "author": {
+    "name": "Scott Lopez",
+    "email": "github@sl.neteng.cc",
+    "url": "https://bio.neteng.pro"
+  },
+  "type": "module",
+  "scripts": {
+    "format": "prettier --check .",
+    "format:fix": "prettier --write .",
+    "lint:md": "npx markdownlint-cli2 \"**/*.{md,markdown}\" \"#node_modules/**\"",
+    "lint:all": "npm run lint:md && npm run format",
+    "checkout": "npm run lint:all",
+    "delete": "rm -rf node_modules package-lock.json",
+    "clean": "npm run delete && npm cache clean --force && npm install",
+    "upgrade": "npx npm-check-updates -u"
+  },
+  "devDependencies": {
+    "markdownlint": "^0.38.0",
+    "markdownlint-cli2": "^0.18.1",
+    "prettier": "3.5.3"
+  }
+}

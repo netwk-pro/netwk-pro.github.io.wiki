@@ -1,0 +1,28 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "Betterbird",
+    "Keybase",
+    "keypair",
+    "keyserver",
+    "Kleopatra",
+    "Mailvelope",
+    "openpgp",
+    "posthog",
+    "publickey",
+    "Reconsent",
+    "subsite",
+    "vite",
+    "Webmail"
+  ],
+  "ignorePaths": [
+    ".gitignore",
+    ".gitattributes",
+    "**/node_modules/**",
+    "**/coverage/**"
+  ],
+  "ignoreWords": [],
+  "enableFiletypes": ["javascript", "typescript", "json", "markdown", "html"],
+  "useGitignore": true
+}
