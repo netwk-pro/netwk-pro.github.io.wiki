@@ -1,6 +1,7 @@
 ### 🧠 Network Pro Wiki
 
-> [[Home|🏠 Home]]  
+🏠 [[Home]]
+
 > _Placeholder structure; most pages are pending creation._
 
 ---
