@@ -10,6 +10,7 @@
 
 - [[Environment Requirements]]
 - [[Editor Configuration]]
+- [[Recommended VS Code Extensions]]
 - [[CLI Scripts]]
 
 ---
@@ -22,10 +23,25 @@
 
 ---
 
+### 🔍 Application Behavior
+
+- [[Tracking Preferences & Privacy Signals]]
+- [[Service Worker Lifecycle]]
+
+---
+
 ### 🚀 CI/CD
 
 - [[CI-CD Workflows]]
 - [[Versioning & Releases]]
+
+---
+
+### 🔐 PGP Usage
+
+- [[01-PGP-Howto]]
+- [[02-PGP-Windows]]
+- [[03-PGP-Email]]
 
 ---
 
