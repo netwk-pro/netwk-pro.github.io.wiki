@@ -58,12 +58,12 @@ stack.
 
 ### 🔐 PGP Usage
 
-- [Getting Started with PGP](01-PGP-Howto)  
-  Installing GPG, generating keys, and verifying signatures.
-- [PGP on Windows](02-PGP-Windows)  
-  Recommended tools and key management on Windows.
-- [PGP for Email](03-PGP-Email)  
-  Guidance for using PGP with email clients and services.
+1. [Getting Started with PGP](01-PGP-Howto)  
+   Installing GPG, generating keys, and verifying signatures.
+2. [PGP on Windows](02-PGP-Windows)  
+   Recommended tools and key management on Windows.
+3. [PGP for Email](03-PGP-Email)  
+   Guidance for using PGP with email clients and services.
 
 ### 📚 Documentation Maintenance
 

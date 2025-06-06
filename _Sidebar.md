@@ -39,9 +39,9 @@
 
 ### 🔐 PGP Usage
 
-- [[01-PGP-Howto]]
-- [[02-PGP-Windows]]
-- [[03-PGP-Email]]
+- [Getting Started with PGP](01-PGP-Howto)
+- [PGP on Windows](02-PGP-Windows)
+- [PGP for Email](03-PGP-Email)
 
 ---
 
