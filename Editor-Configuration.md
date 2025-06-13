@@ -1,15 +1,13 @@
-<section id="top">
+<a name="top"></a>
 
 ### Table of Contents
 
 - [Recommended Toolchain](#toolchain)
 - [Tooling Configuration](#toolconfig)
 
-</section>
-
 ---
 
-<section id="toolchain">
+<a name="toolchain"></a>
 
 ## 🛠 Recommended Toolchain
 
@@ -52,13 +50,11 @@ npm run lint:fix
 npm run format:fix
 ```
 
-</section>
-
 <sub>[Back to top](#top)</sub>
 
 ---
 
-<section id="toolconfig">
+<a name="toolconfig">
 
 ## ⚙️ Tooling Configuration
 
@@ -85,8 +81,6 @@ avoids surprises later.
 > Note: `.vscode/extensions.json` defines a minimal recommended dev stack for
 > VSCodium / VS Code. These extensions are **optional but thoughtfully curated**
 > to improve developer experience without introducing bloat.
-
-</section>
 
 <sub>[Back to top](#top)</sub>
 
