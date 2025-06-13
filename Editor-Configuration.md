@@ -1,7 +1,11 @@
+<section id="top">
+
 ### Table of Contents
 
 - [Recommended Toolchain](#toolchain)
 - [Tooling Configuration](#toolconfig)
+
+</section>
 
 ---
 
