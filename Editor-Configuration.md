@@ -1,13 +1,7 @@
-# Editor Configuration
-
-<!-- markdownlint-disable MD001 -->
-
 ### Table of Contents
 
 - [Recommended Toolchain](#toolchain)
 - [Tooling Configuration](#toolconfig)
-
-<!-- markdownlint-enable MD001 -->
 
 ---
 
