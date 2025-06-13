@@ -1,4 +1,4 @@
-<section id="top">
+<a name="top"></a>
 
 ### Table of Contents
 
@@ -11,14 +11,12 @@
 - [Audits / Validation](#audits)
 - [Lifecycle Hooks](#lifecycle)
 
-</section>
-
 ---
 
 The following CLI commands are available via `npm run <script>` or
 `pnpm run <script>`.
 
-<section id="development">
+<a name="development"></a>
 
 ### 🔄 Development
 
@@ -31,13 +29,11 @@ The following CLI commands are available via `npm run <script>` or
 | `build:netlify` | Build using Netlify CLI                                                  |
 | `css:bundle`    | Bundle and minify CSS                                                    |
 
-</section>
-
 <sub>[Back to top](#top)</sub>
 
 &nbsp;
 
-<section id="pre-check">
+<a name="pre-check"></a>
 
 ### ✅ Pre-check / Sync
 
@@ -50,13 +46,11 @@ The following CLI commands are available via `npm run <script>` or
 | `checkout`    | Full local validation: check versions, test (incl. audit coverage), lint, typecheck |
 | `verify`      | Alias for `checkout`                                                                |
 
-</section>
-
 <sub>[Back to top](#top)</sub>
 
 &nbsp;
 
-<section id="cleanup">
+<a name="cleanup"></a>
 
 ### 🧹 Cleanup & Maintenance
 
@@ -66,13 +60,11 @@ The following CLI commands are available via `npm run <script>` or
 | `clean`   | Fully reset environment and reinstall           |
 | `upgrade` | Update all dependencies via `npm-check-updates` |
 
-</section>
-
 <sub>[Back to top](#top)</sub>
 
 &nbsp;
 
-<section id="testing">
+<a name="testing"></a>
 
 ### 🧪 Testing
 
@@ -86,13 +78,11 @@ The following CLI commands are available via `npm run <script>` or
 | `test:coverage` | Collect coverage from both client and server                  |
 | `test:e2e`      | Runs E2E tests with up to 1 automatic retry on failure        |
 
-</section>
-
 <sub>[Back to top](#top)</sub>
 
 &nbsp;
 
-<section id="linting">
+<a name="linting"></a>
 
 ### 🧼 Linting & Formatting
 
@@ -107,13 +97,11 @@ The following CLI commands are available via `npm run <script>` or
 | `format`     | Run Prettier formatting check           |
 | `format:fix` | Auto-format code using Prettier         |
 
-</section>
-
 <sub>[Back to top](#top)</sub>
 
 &nbsp;
 
-<section id="lighthouse">
+<a name="lighthouse"></a>
 
 ### 💡 Lighthouse / Performance
 
@@ -122,13 +110,11 @@ The following CLI commands are available via `npm run <script>` or
 | `lhci`     | Alias for Lighthouse CI   |
 | `lhci:run` | Run Lighthouse CI autorun |
 
-</section>
-
 <sub>[Back to top](#top)</sub>
 
 &nbsp;
 
-<section id="audits">
+<a name="audits"></a>
 
 ### 📋 Audits / Validation
 
@@ -138,20 +124,16 @@ The following CLI commands are available via `npm run <script>` or
 | `head:flatten`   | Flatten headers for Netlify                          |
 | `head:validate`  | Validate headers file against project config         |
 
-</section>
-
 <sub>[Back to top](#top)</sub>
 
 &nbsp;
 
-<section id="lifecycle">
+<a name="lifecycle"></a>
 
 ### 🔄 Lifecycle Hooks
 
 | Script        | Description                         |
 | ------------- | ----------------------------------- |
 | `postinstall` | Ensures version check after install |
-
-</section>
 
 <sub>[Back to top](#top)</sub>
