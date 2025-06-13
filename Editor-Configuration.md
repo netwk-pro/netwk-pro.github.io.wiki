@@ -54,7 +54,7 @@ npm run format:fix
 
 ---
 
-<a name="toolconfig">
+<a name="toolconfig"></a>
 
 ## ⚙️ Tooling Configuration
 
