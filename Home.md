@@ -21,7 +21,7 @@ stack.
 
 ### 🛠 Setup & Tooling
 
-- [Environment Requirements](Environment-Requirement)  
+- [Environment Requirements](Environment-Requirements)  
   Node, npm, version managers, OS-specific notes.
 - [Editor Configuration](Editor-Configuration)  
   Workspace settings, recommended VS Code/VSCodium extensions.
