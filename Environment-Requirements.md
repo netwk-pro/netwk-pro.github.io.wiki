@@ -43,6 +43,8 @@ version manager:
 This repository includes `.nvmrc` and `.node-version` files to streamline setup
 with these tools.
 
+&nbsp;
+
 <sub>[Back to top](#top)</sub>
 
 <a name="local-setup"></a>
@@ -57,10 +59,12 @@ Run the following to bootstrap your local dev environment:
 
 This script:
 
-- Detects your OS (macOS/Linux)
-- Installs Playwright dependencies (if required)
-- Copies `.env.template` to `.env` if not already present
-- Installs Node packages and validates the environment
+- **Detects your OS** (macOS/Linux)
+- **Installs** Playwright dependencies (if required)
+- **Copies** `.env.template` to `.env` if not already present
+- **Installs** Node packages and validates the environment
+
+&nbsp;
 
 <sub>[Back to top](#top)</sub>
 
@@ -85,6 +89,8 @@ npx playwright install
 
 This installs required browser binaries for testing.
 
+&nbsp;
+
 <sub>[Back to top](#top)</sub>
 
 <a name="postinstall"></a>
@@ -95,6 +101,8 @@ After npm install, several validations run automatically:
 
 - Node and npm version checks
 - Friendly guidance if your setup is out of spec
+
+&nbsp;
 
 <sub>[Back to top](#top)</sub>
 
@@ -113,18 +121,20 @@ project enforces specific Node.js and npm versions via the `"engines"` field in
 }
 ```
 
-Version compliance is **softly enforced** after installation via a postinstall
-lifecycle hook:
+Version compliance is **gently enforced** after installation (non-blocking
+during `npm install`) via a postinstall lifecycle hook:
 
 ```bash
 npm run check:node
 ```
 
-This script runs `scripts/checkNode.js`, which compares your current Node.js and
-npm versions against the required ranges. During the install phase, it will log
-**warnings** for out-of-range versions but allow installation to continue. In
-all other contexts (manual runs, CI workflows, etc.), it will **fail** with a
-descriptive error if the versions are out of spec.
+This script runs
+[`scripts/checkNode.js`](https://github.com/netwk-pro/netwk-pro.github.io/blob/master/scripts/checkNode.js),
+which compares your current Node.js and npm versions against the required
+ranges. During the install phase, it will log **warnings** for out-of-range
+versions but allow installation to continue. In all other contexts (manual runs,
+CI workflows, etc.), it will **fail** with a descriptive error if the versions
+are out of spec.
 
 **_Node Version Check (snippet from `scripts/checkNode.js`)_**
 
@@ -173,5 +183,7 @@ To manually verify your environment:
 node -v     # Should fall within engines.node
 npm -v      # Should fall within engines.npm
 ```
+
+&nbsp;
 
 <sub>[Back to top](#top)</sub>
