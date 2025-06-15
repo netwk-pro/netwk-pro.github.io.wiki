@@ -1,3 +1,11 @@
+<!---
+title: Network Pro Wiki - Sidebar
+description: Sidebar for the Network Pro™ Wiki.
+author: Scott Lopez
+last_updated: 2025-06-15
+related: [Home.md, _Footer.md]
+-->
+
 ### 🧠 Network Pro Wiki
 
 🏠 [[Home]]
@@ -39,9 +47,9 @@
 
 ### 🔐 PGP Usage
 
-1. [Getting Started with PGP](Getting-Started-with-PGP)
-2. [PGP on Windows](PGP-on-Windows)
-3. [PGP for Email](PGP-for-Email)
+1. [[Getting Started with PGP]]
+2. [[PGP on Windows]]
+3. [[PGP for Email]]
 
 ---
 

@@ -1,3 +1,11 @@
+<!---
+title: PGP for Email
+description: How to encrypt email using PGP.
+author: Scott Lopez
+last_updated: 2025-06-15
+related: [Getting-Started-with-PGP.md, PGP-on-Windows.md]
+-->
+
 # 📧 Encrypting Email with PGP
 
 > This guide walks you through using PGP (Pretty Good Privacy) to encrypt email

@@ -1,3 +1,11 @@
+<!---
+title: Getting Started with PGP
+description: Installing GPG, generating keys, and verifying signatures.
+author: Scott Lopez
+last_updated: 2025-06-15
+related: [PGP-on-Windows.md, PGP-for-Email.md]
+-->
+
 # 🔐 How to Encrypt Messages Using PGP
 
 This guide explains how to encrypt a message or file using PGP (Pretty Good

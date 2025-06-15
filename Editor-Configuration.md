@@ -1,3 +1,10 @@
+<!---
+title: Editor Configuration
+description: IDE setup instructions, including recommended toolchain.
+author: Scott Lopez
+last_updated: 2025-06-15
+-->
+
 <a name="top"></a>
 
 ### Table of Contents

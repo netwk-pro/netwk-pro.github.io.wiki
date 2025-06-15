@@ -1,3 +1,11 @@
+<!---
+title: Network Pro — Developer Wiki
+description: Internal documentation and contributor onboarding resources.
+author: Scott Lopez
+last_updated: 2025-06-15
+related: [_Footer.md, _Sidebar.md]
+-->
+
 # 🧠 Network Pro — Developer Wiki
 
 > Internal documentation and contributor onboarding resources for the
@@ -25,7 +33,7 @@ stack.
   Node, npm, version managers, OS-specific notes.
 - [Editor Configuration](Editor-Configuration)  
   Workspace settings, recommended VS Code/VSCodium extensions.
-- [Recommended VS Code Extensions](Recommended-Extensions)  
+- [Recommended VS Code Extensions](Recommended-VS-Code-Extensions)  
   Curated list of extensions to improve DX.
 - [CLI Scripts Reference](CLI-Scripts)  
   `npm run` scripts explained with tips for usage.

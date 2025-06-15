@@ -1,3 +1,11 @@
+<!---
+title: Using PGP on Windows
+description: A Windows-focused walkthrough of encrypting a message or file using Gpg4win and Kleopatra.
+author: Scott Lopez
+last_updated: 2025-06-15
+related: [Getting-Started-with-PGP.md, PGP-for-Email.md]
+-->
+
 # 💻 Using PGP on Windows (Gpg4win & Kleopatra)
 
 ## This section walks through encrypting a message or file using **Gpg4win** and its GUI tool **Kleopatra**

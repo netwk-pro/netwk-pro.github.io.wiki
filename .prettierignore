@@ -7,17 +7,8 @@
 # Custom ignores
 
 
-# Licenses
-static/assets/license
-
 # Minified CSS
 *.min.css
-
-# SvelteKit
-.svelte-kit/*
-src/lib/styles
-src/lib/*.js
-src/lib/data/*.js
 
 # Node.js dependencies
 node_modules

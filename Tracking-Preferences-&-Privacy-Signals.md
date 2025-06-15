@@ -1,8 +1,13 @@
-<!-- markdownlint-disable MD018 -->
+<!---
+title: Tracking Preferences & Privacy Signals
+description: Details of how Network Pro™ handles analytics tracking.
+author: Scott Lopez
+last_updated: 2025-06-15
+-->
 
 ## Overview
 
-This document explains how Network Pro handles analytics tracking in a
+This document explains how Network Pro™ handles analytics tracking in a
 privacy-aware, user-consented, and standards-compliant manner. It covers:
 
 - Tracking preference storage (cookies)

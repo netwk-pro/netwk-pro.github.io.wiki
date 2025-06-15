@@ -1,3 +1,11 @@
+<!---
+title: Environment Requirements
+description: Essential environment requirements and setup
+recommendations for contributing to Network Pro™.
+author: Scott Lopez
+last_updated: 2025-06-15
+-->
+
 <a name="top"></a>
 
 This page outlines the essential environment requirements and setup

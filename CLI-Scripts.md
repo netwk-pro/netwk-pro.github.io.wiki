@@ -1,3 +1,10 @@
+<!---
+title: CLI Scripts
+description: A comprehensive listing of all CLI script commands.
+author: Scott Lopez
+last_updated: 2025-06-15
+-->
+
 <a name="top"></a>
 
 ### Table of Contents
