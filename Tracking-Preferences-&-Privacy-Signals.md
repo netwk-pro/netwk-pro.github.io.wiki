@@ -1,5 +1,3 @@
-# Tracking Preferences & Privacy Signals
-
 <!-- markdownlint-disable MD018 -->
 
 ## Overview

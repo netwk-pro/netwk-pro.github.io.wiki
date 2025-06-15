@@ -1,6 +1,4 @@
-# 🧩 Recommended VS Code Extensions
-
-To streamline development and ensure consistency across contributors, we
+🧩 To streamline development and ensure consistency across contributors, we
 recommend the following VS Code extensions. These are optional but align with
 our formatting, linting, and testing toolchain.
 
