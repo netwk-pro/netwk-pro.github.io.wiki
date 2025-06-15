@@ -39,9 +39,9 @@
 
 ### 🔐 PGP Usage
 
-1. [Getting Started with PGP](Getting-Started-with-PGP.md)
-2. [PGP on Windows](PGP-on-Windows.md)
-3. [PGP for Email](PGP-for-Email.md)
+1. [Getting Started with PGP](Getting-Started-with-PGP)
+2. [PGP on Windows](PGP-on-Windows)
+3. [PGP for Email](PGP-for-Email)
 
 ---
 
