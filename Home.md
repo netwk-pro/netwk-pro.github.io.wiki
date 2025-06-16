@@ -59,7 +59,7 @@ stack.
 
 ### 🚀 CI/CD
 
-- [GitHub Actions Workflows](CI-CD-Workflows)  
+- [GitHub Actions Workflows](GitHub-Actions-Workflows)  
   How our deploy/audit pipelines are structured.
 - [Versioning & Releases](Versioning-&-Releases)  
   Publishing, changelog generation, NPM tagging conventions.

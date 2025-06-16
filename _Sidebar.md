@@ -40,7 +40,7 @@ related: [Home.md, _Footer.md]
 
 ### 🚀 CI/CD
 
-- [[CI-CD Workflows]]
+- [[GitHub Actions Workflows]]
 - [[Versioning & Releases]]
 
 ---
