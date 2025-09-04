@@ -11,9 +11,6 @@ related: [_Footer.md, _Sidebar.md]
 > Internal documentation and contributor onboarding resources for the
 > [Network Pro&trade; Web Presence](https://github.com/netwk-pro/netwk-pro.github.io)
 > project.  
-> **Note:** Most of the below links are currently non-functional and serve
-> solely as placeholders. Once pages are added, the placeholder links will be
-> removed.
 
 ---
 
