@@ -10,8 +10,6 @@ related: [Home.md, _Footer.md]
 
 🏠 [[Home]]
 
-> _Placeholder structure; most pages are pending creation._
-
 ---
 
 ### 🛠 Setup & Tooling
