@@ -129,8 +129,6 @@ The following CLI commands are available via `npm run <script>` or
 | Script           | Description                                          |
 | ---------------- | ---------------------------------------------------- |
 | `audit:coverage` | Warn about untested modules in `src/` and `scripts/` |
-| `head:flatten`   | Flatten headers for Netlify                          |
-| `head:validate`  | Validate headers file against project config         |
 
 <sub>[Back to top](#top)</sub>
 
