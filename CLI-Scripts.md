@@ -2,7 +2,7 @@
 title: CLI Scripts
 description: A comprehensive listing of all CLI script commands.
 author: Scott Lopez
-last_updated: 2025-06-15
+last_updated: 2025-10-31
 -->
 
 <a name="top"></a>
@@ -32,8 +32,8 @@ The following CLI commands are available via `npm run <script>` or
 | `dev`           | Start development server with Vite                                       |
 | `preview`       | Preview production build locally                                         |
 | `build`         | Build the project with Vite                                              |
-| `dev:netlify`   | Start local dev server using Netlify Dev (emulates serverless + headers) |
-| `build:netlify` | Build using Netlify CLI                                                  |
+| `dev:vercel`    | Start local dev server using Vercel Dev (emulates serverless + headers)  |
+| `build:vercel`  | Build using Vercel CLI                                                   |
 | `css:bundle`    | Bundle and minify CSS                                                    |
 
 <sub>[Back to top](#top)</sub>
@@ -65,6 +65,7 @@ The following CLI commands are available via `npm run <script>` or
 | --------- | ----------------------------------------------- |
 | `delete`  | Remove build artifacts and `node_modules`       |
 | `clean`   | Fully reset environment and reinstall           |
+| `check:updates` | Check for dependency updates via `npm-check-updates` |
 | `upgrade` | Update all dependencies via `npm-check-updates` |
 
 <sub>[Back to top](#top)</sub>
