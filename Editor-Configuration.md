@@ -2,7 +2,7 @@
 title: Editor Configuration
 description: IDE setup instructions, including recommended toolchain.
 author: Scott Lopez
-last_updated: 2025-06-15
+last_updated: 2025-11-02
 -->
 
 <a name="top"></a>
@@ -11,6 +11,7 @@ last_updated: 2025-06-15
 
 - [Recommended Toolchain](#toolchain)
 - [Tooling Configuration](#toolconfig)
+- [Automation & Pre-Push Hooks](#automation)
 
 ---
 
@@ -88,6 +89,50 @@ avoids surprises later.
 > Note: `.vscode/extensions.json` defines a minimal recommended dev stack for
 > VSCodium / VS Code. These extensions are **optional but thoughtfully curated**
 > to improve developer experience without introducing bloat.
+
+<sub>[Back to top](#top)</sub>
+
+---
+
+<a name="automation"></a>
+
+## 🔁 Automation & Pre-Push Hooks
+
+To maintain consistent code quality before changes are pushed, developers may optionally enable **local Git automation**.
+
+| Tool                                                                 | Purpose                                                                 |
+| -------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| **[`npm-run-all`](https://github.com/mysticatea/npm-run-all)**       | Runs multiple linting and formatting commands in parallel or sequence   |
+| **[`simple-git-hooks`](https://github.com/toplenboren/simple-git-hooks)** | Lightweight Git hook manager (no extra binaries or Git dependencies)    |
+
+### Optional: Lint-before-push workflow
+
+Developers can enable an automatic lint and format check before pushing:
+
+```bash
+npm install --save-dev npm-run-all simple-git-hooks
+```
+
+Then, in `package.json`:
+
+```json
+"scripts": {
+  "lint:all": "npm-run-all --parallel lint lint:md lint:css format"
+},
+"simple-git-hooks": {
+  "pre-push": "npm run lint:all"
+}
+```
+
+Activate the hooks:
+
+```bash
+npx simple-git-hooks
+```
+
+This ensures all code passes lint and format checks locally before being pushed to remote branches.
+
+> ⚙️ These tools are optional for contributors but help keep the local environment consistent with CI checks.
 
 <sub>[Back to top](#top)</sub>
 
