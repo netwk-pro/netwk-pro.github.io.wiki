@@ -124,8 +124,8 @@ project enforces specific Node.js and npm versions via the `"engines"` field in
 
 ```json
 "engines": {
-  "node": ">=22.0.0 <25",
-  "npm": ">=10.0.0 <12"
+  "node": ">=24.15.0 <25",
+  "npm": ">=10.0.0 <13"
 }
 ```
 
