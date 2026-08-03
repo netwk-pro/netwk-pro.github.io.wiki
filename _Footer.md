@@ -2,7 +2,7 @@
 title: Network Pro Wiki - Footer
 description: Footer for the Network Pro™ Wiki.
 author: Scott Lopez
-last_updated: 2025-06-15
+last_updated: 2026-08-02
 related: [Home.md, _Sidebar.md]
 -->
 
@@ -18,8 +18,8 @@ related: [Home.md, _Sidebar.md]
 💡 _This page is part of the internal wiki for Network Pro™. To contribute or
 suggest changes, see_ [[Contributing to the Wiki]].
 
-Copyright &copy; 2025  
-Network Pro Strategies
+Copyright &copy; 2025, 2026  
+Network Pro Strategies, LLC
 
 Network Pro&trade;, the shield logo, and the "Locking Down Networks...&trade;"
 slogan are [trademarks](https://netwk.pro/license#trademark) of Network Pro
