@@ -3,7 +3,7 @@ title: Environment Requirements
 description: Essential environment requirements and setup
 recommendations for contributing to Network Pro™.
 author: Scott Lopez
-last_updated: 2026-08-03
+last_updated: 2026-11-27
 -->
 
 <a name="top"></a>
@@ -31,8 +31,8 @@ Ensure the following versions are installed on your system:
 
 ```json
 "engines": {
-  "node": ">=24.15.0 <25",
-  "npm": ">=10.0.0 <13"
+  "node": ">=24.15.0 <27",
+  "npm": ">=11 <13"
 }
 ```
 
